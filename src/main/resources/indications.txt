@@ -1,0 +1,11 @@
+Langage orienté objet popularisé par Sun
+Invocation à distance en Java
+Programme qui sert des services
+Programme qui consomme des services
+Ensemble de connexions entre machines
+Unité d'exécution concurrente
+Mot clé pour interdire races
+Unité de transfert réseau
+Point de communication réseau
+Structure LIFO
+
